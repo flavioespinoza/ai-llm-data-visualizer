@@ -1,52 +1,41 @@
 {
-	"name": "ai-llm-data-visualizer",
+	"name": "ai-video-game-character-concept-generator",
 	"version": "0.1.0",
 	"private": true,
-	"author": "Flavio Espinoza <flavioe.spinoza@gmail.com>",
 	"scripts": {
-		"dev": "next dev --turbopack",
+		"dev": "next dev",
 		"build": "next build",
 		"start": "next start",
-		"lint": "next lint",
-		"format": "prettier --write ."
+		"lint": "eslint",
+		"clean": "prettier --write ."
 	},
 	"dependencies": {
-		"@flavioespinoza/salsa-ui": "^1.0.51",
-		"@radix-ui/react-slot": "^1.1.2",
-		"ai": "^2.1.6",
-		"class-variance-authority": "^0.7.1",
+		"@radix-ui/react-dialog": "^1.1.15",
 		"clsx": "^2.1.1",
-		"d3": "^7.8.5",
-		"lucide-react": "^0.483.0",
-		"next": "15.2.3",
-		"next-themes": "^0.2.1",
-		"openai": "^4.20.0",
-		"react": "^19.0.0",
-		"react-dom": "^19.0.0",
-		"tailwind-merge": "^3.0.2",
-		"tailwindcss": "4.0.15",
-		"tw-animate-css": "^1.2.4",
-		"zustand": "^4.4.0"
+		"fluid-tailwind": "^1.0.4",
+		"jotai": "^2.15.1",
+		"lucide-react": "^0.552.0",
+		"mongoose": "^8.19.2",
+		"next": "16.0.1",
+		"openai": "^6.8.0",
+		"react": "19.2.0",
+		"react-dom": "19.2.0",
+		"react-markdown": "^10.1.0",
+		"react-syntax-highlighter": "^15.6.1",
+		"tailwind-merge": "^3.3.1",
+		"zod": "^4.1.12"
 	},
 	"devDependencies": {
-		"@eslint/eslintrc": "^3",
-		"@tailwindcss/container-queries": "^0.1.1",
-		"@tailwindcss/postcss": "^4.0.15",
-		"@tailwindcss/typography": "^0.5.16",
-		"@trivago/prettier-plugin-sort-imports": "^5.2.2",
-		"@types/d3": "^7.4.3",
+		"@tailwindcss/postcss": "^4",
+		"@trivago/prettier-plugin-sort-imports": "^6.0.0",
 		"@types/node": "^20",
 		"@types/react": "^19",
 		"@types/react-dom": "^19",
-		"autoprefixer": "^10.4.14",
 		"eslint": "^9",
-		"eslint-config-next": "15.2.3",
-		"prettier": "^3.5.3",
-		"prettier-plugin-tailwindcss": "^0.6.11",
-		"typescript": "^5.3.3"
-	},
-	"peerDependencies": {
-		"react": ">=18.0.0",
-		"react-dom": ">=18.0.0"
+		"eslint-config-next": "16.0.1",
+		"prettier": "^3.6.2",
+		"prettier-plugin-tailwindcss": "^0.7.1",
+		"tailwindcss": "^4",
+		"typescript": "^5"
 	}
 }
