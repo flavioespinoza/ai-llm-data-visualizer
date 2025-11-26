@@ -1,0 +1,237 @@
+{
+	"version": "1.0.0",
+	"description": "AI Anime Character Prompt Generator - Character Attribute Definitions",
+	"documentation": {
+		"purpose": "This file contains all available character attributes for generating AI image prompts for anime video game characters.",
+		"usage": "Import this file to use attribute values in your application or as reference for API integrations.",
+		"targetAIs": ["Venice AI", "OpenArt", "Midjourney", "Stable Diffusion", "DALL-E"]
+	},
+	"attributes": {
+		"ageDescriptors": {
+			"description": "Age appearance of the character",
+			"values": ["young", "youthful", "teenage", "mature"],
+			"options": [
+				{ "value": "young", "label": "Young", "description": "Early 20s appearance" },
+				{ "value": "youthful", "label": "Youthful", "description": "Late teens to early 20s" },
+				{ "value": "teenage", "label": "Teenage", "description": "Mid to late teens appearance" },
+				{ "value": "mature", "label": "Mature", "description": "Late 20s to early 30s appearance" }
+			]
+		},
+		"ethnicities": {
+			"description": "Character ethnicity or mixed heritage",
+			"note": "Can specify up to 2 ethnicities for mixed heritage characters",
+			"values": [
+				"Japanese",
+				"Mexican",
+				"Swedish",
+				"Nigerian",
+				"German",
+				"Irish",
+				"Korean",
+				"Egyptian",
+				"French",
+				"Brazilian",
+				"Chinese",
+				"Indian",
+				"Italian",
+				"Spanish",
+				"Russian",
+				"Thai",
+				"Vietnamese",
+				"Filipino",
+				"Greek",
+				"Turkish"
+			]
+		},
+		"hairLengths": {
+			"description": "Length of character's hair",
+			"values": ["short", "shoulder-length", "long", "waist-length", "knee-length"],
+			"options": [
+				{ "value": "short", "label": "Short", "description": "Above ears" },
+				{ "value": "shoulder-length", "label": "Shoulder Length", "description": "To shoulders" },
+				{ "value": "long", "label": "Long", "description": "Past shoulders" },
+				{ "value": "waist-length", "label": "Waist Length", "description": "To waist" },
+				{ "value": "knee-length", "label": "Knee Length", "description": "To knees" }
+			]
+		},
+		"hairStyles": {
+			"description": "Style or cut of character's hair",
+			"values": [
+				"straight",
+				"wavy",
+				"curly",
+				"spiky",
+				"braided",
+				"ponytail",
+				"bun",
+				"messy",
+				"twin-tails",
+				"bob-cut",
+				"pixie-cut"
+			]
+		},
+		"hairColors": {
+			"description": "Primary hair color",
+			"values": [
+				"black",
+				"brown",
+				"blonde",
+				"white",
+				"silver",
+				"red",
+				"pink",
+				"blue",
+				"green",
+				"purple",
+				"orange",
+				"multicolor"
+			]
+		},
+		"highlightColors": {
+			"description": "Hair highlight color (optional)",
+			"values": [
+				"none",
+				"brown",
+				"silver",
+				"white",
+				"pink",
+				"blue",
+				"gold",
+				"red",
+				"purple",
+				"green"
+			],
+			"note": "Use 'none' for no highlights"
+		},
+		"eyeShapes": {
+			"description": "Shape of character's eyes",
+			"values": [
+				"round",
+				"almond-shaped",
+				"sharp",
+				"gentle",
+				"narrow",
+				"wide",
+				"upturned",
+				"downturned"
+			]
+		},
+		"eyeColors": {
+			"description": "Color of character's eyes",
+			"values": [
+				"brown",
+				"blue",
+				"green",
+				"hazel",
+				"amber",
+				"grey",
+				"gold",
+				"red",
+				"violet",
+				"heterochromia"
+			],
+			"note": "heterochromia = different colored eyes"
+		},
+		"skinTones": {
+			"description": "Character's skin tone",
+			"values": ["pale", "fair", "light", "olive", "tan", "brown", "dark", "ebony"]
+		},
+		"breastSizes": {
+			"description": "Chest size for female characters",
+			"values": ["flat-chested", "small", "medium", "large", "huge"]
+		},
+		"bodyTypes": {
+			"description": "Overall body build and physique",
+			"values": [
+				"petite",
+				"slender",
+				"lithe",
+				"athletic",
+				"toned",
+				"muscular",
+				"curvy",
+				"voluptuous",
+				"stocky"
+			]
+		},
+		"clothingStates": {
+			"description": "Clothing status of the character",
+			"values": ["naked", "partially-clothed", "clothed"],
+			"options": [
+				{ "value": "naked", "label": "Naked", "description": "Completely naked, no clothing" },
+				{
+					"value": "partially-clothed",
+					"label": "Partially Clothed",
+					"description": "Some clothing"
+				},
+				{ "value": "clothed", "label": "Clothed", "description": "Fully clothed" }
+			]
+		}
+	},
+	"promptStructure": {
+		"description": "Structure of the generated AI prompt",
+		"sections": {
+			"qualityTags": {
+				"description": "Quality and style tags that appear at the beginning",
+				"default": ["masterpiece", "best quality", "anime style", "clean lineart", "cel shading"]
+			},
+			"characterType": {
+				"description": "Type of reference being created",
+				"default": "reference sheet, character turnaround, full body, four distinct poses"
+			},
+			"characterDescription": {
+				"description": "Detailed description of character attributes",
+				"includes": [
+					"age descriptor",
+					"ethnicity",
+					"hair (length, style, color, highlights)",
+					"eyes (shape, color)",
+					"skin tone",
+					"body type",
+					"breast size",
+					"clothing state"
+				]
+			},
+			"poses": {
+				"description": "Four distinct pose descriptions",
+				"default": [
+					"Pose 1: Front view, standing, facing directly at the viewer, shoulders squared to the camera",
+					"Pose 2: Side view, standing, looking directly over her shoulder at the camera",
+					"Pose 3: Back view, standing, back completely towards the viewer, looking over her shoulder",
+					"Pose 4: Three-quarter view, standing, facing the camera with her right shoulder towards the viewer"
+				]
+			},
+			"background": {
+				"description": "Background style specification",
+				"default": "simple, flat, light grey background, clean, no artifacts, no text, no shadows"
+			},
+			"styleNotes": {
+				"description": "Additional style guidance",
+				"default": [
+					"sharp lines",
+					"vibrant but not overly saturated colors",
+					"avoid realism",
+					"stylized anime aesthetic"
+				]
+			}
+		}
+	},
+	"examplePrompt": {
+		"character": {
+			"ageDescriptor": "young",
+			"ethnicity1": "Japanese",
+			"ethnicity2": "Mexican",
+			"hairLength": "long",
+			"hairStyle": "straight",
+			"hairColor": "black",
+			"hairHighlightColor": "brown",
+			"eyeShape": "almond-shaped",
+			"eyeColor": "brown",
+			"skinTone": "fair",
+			"breastSize": "medium",
+			"bodyType": "athletic",
+			"clothingState": "naked"
+		},
+		"generatedPrompt": "masterpiece, best quality, anime style, clean lineart, cel shading, reference sheet, character turnaround, full body, four distinct poses, a single beautiful young woman, Japanese and Mexican descent, long straight black hair with brown highlights, almond-shaped brown eyes, fair skin, athletic build, medium chest, completely naked, no clothing, no jewelry, anatomically correct.\n\nPose 1: Front view, standing, facing directly at the viewer, shoulders squared to the camera. Pose 2: Side view, standing, looking directly over her shoulder at the camera. Pose 3: Back view, standing, back completely towards the viewer, looking over her shoulder. Pose 4: Three-quarter view, standing, facing the camera with her right shoulder towards the viewer.\n\nBackground: simple, flat, light grey background, clean, no artifacts, no text, no shadows\n\nStyle Notes: sharp lines, vibrant but not overly saturated colors, avoid realism, stylized anime aesthetic."
+	}
+}
